@@ -18,7 +18,7 @@
 
   I've been building software for over 16 years, and somewhere along the way I realized that what I enjoy most about programming isn't the programming itself — it's figuring things out.
 
-  My career has taken me from Delphi and .NET desktop applications to mobile development, modern web platforms, cloud infrastructure, Rust, and artificial intelligence. I enjoy switching between technologies, but I don't believe every problem needs the latest framework. I'd rather understand what we're solving first.
+  My career has taken me from Delphi and .NET desktop applications to mobile development, modern web platforms, cloud infrastructure and artificial intelligence. I enjoy switching between technologies, but I don't believe every problem needs the latest framework. I'd rather understand what we're solving first.
 
   **Xamarin holds a special place in my story.** Bringing C# and .NET into the mobile world was an important chapter in my life as a developer. It's a technology I still look back on with a lot of appreciation. Frameworks come and go, but what we learn while building with them stays with us.
 
